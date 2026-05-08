@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chroma — Gizlilik Politikası</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f0e14;
+      color: #fff;
+      padding: 40px 24px;
+      max-width: 680px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-bottom: 40px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: 0.5px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.4);
+      padding: 6px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .lang-btn.active {
+      background: #fff;
+      color: #000;
+      border-color: #fff;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .logo-box {
+      width: 40px;
+      height: 40px;
+      background: #FF8C42;
+      border-radius: 10px;
+    }
+    .logo-text {
+      font-size: 24px;
+      font-weight: 200;
+      letter-spacing: -1px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 200;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+    .date {
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 1px;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-top: 36px;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 12px;
+    }
+    a {
+      color: #FF8C42;
+      text-decoration: none;
+    }
+    .divider {
+      border: none;
+      border-top: 0.5px solid rgba(255,255,255,0.08);
+      margin: 40px 0;
+    }
+    .content { display: none; }
+    .content.active { display: block; }
+  </style>
+</head>
+<body>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('tr')">TR</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+
+  <div class="logo">
+    <div class="logo-box"></div>
+    <span class="logo-text">chroma</span>
+  </div>
+
+  <!-- TÜRKÇE -->
+  <div class="content active" id="tr">
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">SON GÜNCELLEME: MAYIS 2026</p>
+
+    <p>Chroma, Mamoot Studio tarafından geliştirilmiş bir mobil renk hafızası oyunudur. Bu gizlilik politikası, uygulamayı kullandığınızda hangi verilerin toplandığını ve nasıl kullanıldığını açıklar.</p>
+
+    <h2>Topladığımız Veriler</h2>
+    <p>Uygulama yalnızca şu verileri toplar ve saklar:</p>
+    <p>— Oyuncu adı (siz girene kadar toplanmaz)<br>
+    — Oyun içi yüksek skorlar<br>
+    — Günlük meydan okuma skorları (sıralama tablosu için)<br>
+    — Dil ve titreşim tercihleri</p>
+
+    <h2>Verilerin Kullanımı</h2>
+    <p>Toplanan veriler yalnızca oyun deneyimini kişiselleştirmek ve günlük sıralama tablosunu oluşturmak amacıyla kullanılır. Verileriniz üçüncü taraflarla paylaşılmaz, satılmaz veya reklam amaçlı kullanılmaz.</p>
+
+    <h2>Yerel Depolama</h2>
+    <p>Yüksek skorlar, tercihler ve oyuncu adı yalnızca cihazınızda yerel olarak saklanır. Bu verilere yalnızca siz erişebilirsiniz.</p>
+
+    <h2>Günlük Meydan Okuma</h2>
+    <p>Günlük meydan okuma modunu oynadığınızda, oyuncu adınız ve skorunuz sunucularımızda saklanır ve sıralama tablosunda gösterilir. Bu veri herkese açıktır.</p>
+
+    <h2>Çocukların Gizliliği</h2>
+    <p>Uygulamamız 13 yaş altı çocuklara yönelik değildir. Bilerek 13 yaş altı kullanıcılardan kişisel veri toplamıyoruz.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yayımlanacaktır.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:studio.mamoot@gmail.com">studio.mamoot@gmail.com</a></p>
+  </div>
+
+  <hr class="divider">
+
+  <!-- İNGİLİZCE -->
+  <div class="content" id="en">
+    <h1>Privacy Policy</h1>
+    <p class="date">LAST UPDATED: MAY 2026</p>
+
+    <p>Chroma is a mobile color memory game developed by Mamoot Studio. This privacy policy explains what data is collected and how it is used when you use the app.</p>
+
+    <h2>Data We Collect</h2>
+    <p>The app only collects and stores the following data:</p>
+    <p>— Player name (not collected until you enter it)<br>
+    — In-game high scores<br>
+    — Daily challenge scores (for the leaderboard)<br>
+    — Language and haptics preferences</p>
+
+    <h2>How We Use Your Data</h2>
+    <p>Collected data is used solely to personalize the game experience and generate the daily leaderboard. Your data is never shared with, sold to, or used by third parties for advertising purposes.</p>
+
+    <h2>Local Storage</h2>
+    <p>High scores, preferences, and player name are stored locally on your device only. Only you can access this data.</p>
+
+    <h2>Daily Challenge</h2>
+    <p>When you play the daily challenge mode, your player name and score are stored on our servers and displayed on the leaderboard. This data is publicly visible.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Our app is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy from time to time. Changes will be published on this page.</p>
+
+    <h2>Contact</h2>
+    <p>For questions: <a href="mailto:studio.mamoot@gmail.com">studio.mamoot@gmail.com</a></p>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      document.querySelector(`[onclick="setLang('${lang}')"]`).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
